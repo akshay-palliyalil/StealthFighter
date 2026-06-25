@@ -1,0 +1,897 @@
+fileFormatVersion: 2
+guid: 9d9805ea017c40649afa61a4399b5b03
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1261907290372258281
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_0
+  - first:
+      213: -1097231175600569853
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_1
+  - first:
+      213: -831657202225331457
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_2
+  - first:
+      213: -9102420519605670122
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_3
+  - first:
+      213: 2141257649057694226
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_4
+  - first:
+      213: 4426814021275232335
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_5
+  - first:
+      213: -7278466794234719865
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_6
+  - first:
+      213: 9024686335249304986
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_7
+  - first:
+      213: 5653298730549681868
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_8
+  - first:
+      213: 5973833949424623550
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_9
+  - first:
+      213: 5324225802327352101
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_10
+  - first:
+      213: 8281415434961624073
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_11
+  - first:
+      213: -6042405953925915506
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_12
+  - first:
+      213: -3932703379114601686
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_13
+  - first:
+      213: 5841155372703777473
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_14
+  - first:
+      213: -2967789260948231139
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_15
+  - first:
+      213: 9188252186320716079
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_16
+  - first:
+      213: 6777529635911926718
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_17
+  - first:
+      213: -2847707776607025177
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_18
+  - first:
+      213: 7075735649163701615
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_19
+  - first:
+      213: -3265595411283274488
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_20
+  - first:
+      213: 1327190149357714356
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_21
+  - first:
+      213: 8601305825856608590
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_22
+  - first:
+      213: -8681833557289575017
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_23
+  - first:
+      213: -7512705091686194657
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_24
+  - first:
+      213: -1339689178893324337
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_25
+  - first:
+      213: 6646661758761059694
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_26
+  - first:
+      213: -2921227272855365770
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_27
+  - first:
+      213: -4344149960093952679
+    second: 2d-bullets-game-desinging_1001032-1137-removebg-preview_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 434
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e93d16aef1338110800000000000000
+      internalID: 1261907290372258281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 425
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30208d52f0ad5c0f0800000000000000
+      internalID: -1097231175600569853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 435
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2c67e4e2c5574f0800000000000000
+      internalID: -831657202225331457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 427
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f6dac93c4bda180800000000000000
+      internalID: -9102420519605670122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 427
+        width: 38
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2120ca8ac7647bd10800000000000000
+      internalID: 2141257649057694226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 418
+        width: 38
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4824d8e5e33f6d30800000000000000
+      internalID: 4426814021275232335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 431
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781d92c7301bdfa90800000000000000
+      internalID: -7278466794234719865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 422
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d4bd538602e3d70800000000000000
+      internalID: 9024686335249304986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 406
+        width: 122
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce94933e3d847e40800000000000000
+      internalID: 5653298730549681868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 411
+        width: 40
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf9f96835257e250800000000000000
+      internalID: 5973833949424623550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 415
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523e0b3882373e940800000000000000
+      internalID: 5324225802327352101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 407
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c1356167f7de270800000000000000
+      internalID: 8281415434961624073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 411
+        width: 39
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c5a878ccf052ca0800000000000000
+      internalID: -6042405953925915506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 306
+        width: 127
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2355e0fc1b3c69c0800000000000000
+      internalID: -3932703379114601686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 300
+        width: 121
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c28fdb1dd3ff0150800000000000000
+      internalID: 5841155372703777473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 219
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c26f4246b40d6d0800000000000000
+      internalID: -2967789260948231139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 210
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f214a589eaa338f70800000000000000
+      internalID: 9188252186320716079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 220
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb386338b4f9e0e50800000000000000
+      internalID: 6777529635911926718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 211
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7883f6dd8ea78d0800000000000000
+      internalID: -2847707776607025177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 211
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d68f48510123260800000000000000
+      internalID: 7075735649163701615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 202
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805905a76464ea2d0800000000000000
+      internalID: -3265595411283274488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 216
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb3dd9b8602b6210800000000000000
+      internalID: 1327190149357714356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 190
+        width: 121
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e495ea2b31afd5770800000000000000
+      internalID: 8601305825856608590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 195
+        width: 40
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d50b2c06ee38780800000000000000
+      internalID: -8681833557289575017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 200
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12a6cbe5828db790800000000000000
+      internalID: -7512705091686194657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 192
+        width: 49
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcfe0ae2ac7786de0800000000000000
+      internalID: -1339689178893324337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 196
+        width: 38
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65402177afad3c50800000000000000
+      internalID: 6646661758761059694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 206
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677d54dc547b577d0800000000000000
+      internalID: -2921227272855365770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2d-bullets-game-desinging_1001032-1137-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 85
+        width: 121
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9559299a0aa76b3c0800000000000000
+      internalID: -4344149960093952679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_0: 1261907290372258281
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_1: -1097231175600569853
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_10: 5324225802327352101
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_11: 8281415434961624073
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_12: -6042405953925915506
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_13: -3932703379114601686
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_14: 5841155372703777473
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_15: -2967789260948231139
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_16: 9188252186320716079
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_17: 6777529635911926718
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_18: -2847707776607025177
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_19: 7075735649163701615
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_2: -831657202225331457
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_20: -3265595411283274488
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_21: 1327190149357714356
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_22: 8601305825856608590
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_23: -8681833557289575017
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_24: -7512705091686194657
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_25: -1339689178893324337
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_26: 6646661758761059694
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_27: -2921227272855365770
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_28: -4344149960093952679
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_3: -9102420519605670122
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_4: 2141257649057694226
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_5: 4426814021275232335
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_6: -7278466794234719865
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_7: 9024686335249304986
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_8: 5653298730549681868
+      2d-bullets-game-desinging_1001032-1137-removebg-preview_9: 5973833949424623550
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
